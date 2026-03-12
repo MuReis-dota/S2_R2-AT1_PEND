@@ -1,8 +1,11 @@
-let texto = document.querySelector("#texto");
-let btnMudar = document.querySelector("#btnMudar");
+let campoItem = document.querySelector("#novoItem");
+let btnAdicionar = document.querySelector("#btnAdicionar");
+let lista = document.querySelector("#listaItens");
 
-btnMudar.addEventListener("click", ()=>{
+btnAdicionar.addEventListener("click", ()=>{
 
-    texto.innerText = "Vai corinthians!";
+    let item = campoItem.value;
+
+    lista.innerHTML += `<li>${item}</li>`;
 
 });
